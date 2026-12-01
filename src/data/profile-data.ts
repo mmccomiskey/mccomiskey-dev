@@ -100,7 +100,15 @@ export const profile: Profile = {
       ],
     },
   ],
-  projects: [],
+  projects: [
+    {
+      name: 'garmin-coach-template',
+      description:
+        'Turn AI assistants into a running coach connected to your Garmin account. Reads runs, sleep, HRV, and training status, and builds custom workouts synced directly to your watch.',
+      url: 'https://github.com/mmccomiskey/garmin-coach-template',
+      tags: ['AI / Claude Code', 'Garmin', 'Python', 'Automation'],
+    },
+  ],
   blogLinks: [
     {
       title: 'From Injury to Half Marathon: How I Used...',
