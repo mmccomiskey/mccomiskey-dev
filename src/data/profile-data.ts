@@ -111,6 +111,13 @@ export const profile: Profile = {
   ],
   blogLinks: [
     {
+      title: 'Open-Sourcing My Self-Installing AI Running Coach',
+      url: 'https://www.linkedin.com/pulse/open-sourcing-my-self-installing-ai-running-coach-michael-mccomiskey-nvffe',
+      date: '2026-12-02',
+      blurb:
+        'From running a half marathon to open-sourcing a self-installing AI running coach template connected to Garmin.',
+    },
+    {
       title: 'From Injury to Half Marathon: How I Used...',
       url: 'https://lnkd.in/p/eUAAgF76',
       date: '2026-07-02',
